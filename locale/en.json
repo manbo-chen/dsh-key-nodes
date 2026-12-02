@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Key node markers",
+    "description": "The flag in an answer's action row marks that turn as a key node: a permanently visible amber bar appears at the end of the turn, and the session header gains a ★ N list that jumps to any marked turn. Marks live in the Web app's local storage and are not written into the session log.",
+    "detail": "docs/DETAIL.md"
+  }
+}

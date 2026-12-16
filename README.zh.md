@@ -14,7 +14,7 @@ dsh plugin add github:manbo-chen/dsh-key-nodes
 
 装完在 **设置 → 插件** 里启用，然后刷新 Web 界面。
 
-需要 DSH `0.2.2-rc.1` 或更新版本，且使用 Web 界面（`platform: web`）。
+需要 DSH `0.2.2-rc.1` 到 `0.3.x`，且使用 Web 界面（`platform: web`）。已在 0.2.2-rc.5 与 0.3.0-rc.2 上验证。
 
 ## 用法
 

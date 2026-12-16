@@ -1,6 +1,6 @@
 {
   "name": "dsh-key-nodes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Mark a DeepSeek Harness conversation turn as a key node: an always-visible amber bar under the marked turn, plus a session-header list of every marked turn that jumps back to it.",
   "license": "MIT",
   "type": "module",
@@ -23,7 +23,7 @@
     "url": "https://github.com/manbo-chen/dsh-key-nodes/issues"
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+    "dsh": ">=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
   },
   "exports": {
     ".": "./index.js",
@@ -39,7 +39,8 @@
     "docs",
     "icon.svg",
     "README.md",
-    "README.zh.md"
+    "README.zh.md",
+    "CHANGELOG.md"
   ],
   "dsh": {
     "bundle": {

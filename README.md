@@ -14,7 +14,7 @@ dsh plugin add github:manbo-chen/dsh-key-nodes
 
 Then enable it in **Settings → Plugins** and reload the Web UI.
 
-Requires DSH `0.2.2-rc.1` or newer and the Web UI (`platform: web`).
+Requires DSH `0.2.2-rc.1` through `0.3.x` and the Web UI (`platform: web`). Verified on 0.2.2-rc.5 and 0.3.0-rc.2.
 
 ## Usage
 
